@@ -223,7 +223,7 @@ ORDER BY revenue DESC, e.id ASC;
 
 ## Viva Video
 
-**Viva Video Link:** [\[Add your recorded Viva video link here\]](https://drive.google.com/drive/folders/1PIDY0NV6chgfhn5Kx8Ob6rFzU3BYQJVS?usp=sharing)
+**Viva Video Link:** [(https://drive.google.com/drive/folders/1PIDY0NV6chgfhn5Kx8Ob6rFzU3BYQJVS?usp=sharing)]
 
 ## Conclusion
 
