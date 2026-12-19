@@ -1,3 +1,7 @@
+-- EventHive Event Management · queries.sql
+-- Database: PostgreSQL
+-- Tables used: users, events, bookings
+
 -- Query 1: Booking History
 
 SELECT
